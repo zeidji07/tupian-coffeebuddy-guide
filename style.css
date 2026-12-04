@@ -33,7 +33,26 @@ img {
 }
 
 /* =========================
-3. HEADER (MOBILE STACKED)
+3. PAGE GRID LAYOUT (MOBILE STACKED)
+========================= */
+
+.page {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "masthead"
+        "main"
+        "side"
+        "foot";
+}
+
+.site-header { grid-area: masthead; }
+main         { grid-area: main; }
+.side-panel  { grid-area: side; }
+footer       { grid-area: foot; }
+
+/* =========================
+4. HEADER (MOBILE STACKED)
 ========================= */
 
 .site-header {
@@ -75,14 +94,14 @@ img {
 }
 
 /* =========================
-4. HERO (MOBILE)
+5. HERO (MOBILE)
 ========================= */
 
 .hero {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 120px;
+    min-height: 100px;
     padding: 15px;
     text-align: center;
 }
@@ -94,7 +113,7 @@ img {
 }
 
 /* =========================
-5. MAIN (MOBILE)
+6. MAIN & SIDEBAR (MOBILE)
 ========================= */
 
 main {
@@ -109,8 +128,38 @@ section h2 {
     font-size: 1.4rem;
 }
 
+.side-panel {
+    width: 92%;
+    margin: 0 auto 24px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 18px;
+    border-top: 6px solid var(--brand);
+}
+
+.side-panel h2 {
+    color: var(--brand);
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.side-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.side-panel li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.side-panel li:last-child {
+    border-bottom: none;
+}
+
 /* =========================
-6. PLACE GRID (MOBILE SINGLE COLUMN)
+7. PLACE GRID (MOBILE SINGLE COLUMN)
 ========================= */
 
 .place-grid {
@@ -154,7 +203,7 @@ section h2 {
 }
 
 /* =========================
-7. ABOUT PAGE (MOBILE)
+8. ABOUT PAGE (MOBILE)
 ========================= */
 
 .about-section {
@@ -185,7 +234,7 @@ section h2 {
 }
 
 /* =========================
-8. CONTACT PAGE (MOBILE)
+9. CONTACT PAGE (MOBILE)
 ========================= */
 
 .contact-section {
@@ -206,7 +255,7 @@ section h2 {
 }
 
 /* =========================
-9. PLACE DETAIL (MOBILE)
+10. PLACE DETAIL (MOBILE)
 ========================= */
 
 .place-detail {
@@ -228,7 +277,7 @@ section h2 {
 }
 
 /* =========================
-10. FORMS (MOBILE)
+11. FORMS (MOBILE)
 ========================= */
 
 fieldset {
@@ -296,7 +345,7 @@ button:focus {
 }
 
 /* =========================
-11. FOOTER
+12. FOOTER
 ========================= */
 
 footer {
@@ -308,10 +357,19 @@ footer {
 }
 
 /* =========================
-12. RESPONSIVE ENHANCEMENTS (TABLET & DESKTOP)
+13. RESPONSIVE ENHANCEMENTS (TABLET & DESKTOP)
 ========================= */
 
 @media (min-width: 700px) {
+    .page {
+        grid-template-columns: 220px 1fr;
+        grid-template-areas:
+            "masthead masthead"
+            "side     main"
+            "foot     foot";
+        column-gap: 24px;
+    }
+
     .site-header {
         flex-direction: row;
         justify-content: space-between;
@@ -323,17 +381,23 @@ footer {
         font-size: 1.8rem;
     }
 
+    .side-panel {
+        width: auto;
+        margin: 30px 0 30px 24px;
+        align-self: start;
+    }
+
+    main {
+        width: auto;
+        margin: 30px 24px 30px 0;
+    }
+
     .hero {
-        height: 180px;
+        height: 140px;
     }
 
     .hero p {
         font-size: 1.2rem;
-    }
-
-    main {
-        width: 90%;
-        margin: 30px auto;
     }
 
     section h2 {
@@ -341,7 +405,7 @@ footer {
     }
 
     .place-grid {
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
         gap: 24px;
     }
 
