@@ -461,3 +461,21 @@ footer {
 .place-detail strong {
     color: var(--brand);
 }
+
+/* =========================
+15. GUIDE INFORMATION
+========================= */
+
+#rating-label,
+#budget-check,
+#distance-note {
+    color: var(--brand);
+    font-weight: bold;
+}
+
+.hero h3,
+.about-section h2,
+.contact-section h2,
+.place-detail h2 {
+    margin-top: 20px;
+}
