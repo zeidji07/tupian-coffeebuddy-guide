@@ -441,3 +441,23 @@ footer {
         font-size: 2rem;
     }
 }
+/* =========================
+14. JAVASCRIPT OUTPUT
+========================= */
+
+#shop-count {
+    color: var(--brand);
+    font-weight: bold;
+}
+
+#footer-copyright {
+    margin: 0;
+    font-weight: bold;
+}
+
+.hero strong,
+.about-section strong,
+.contact-section strong,
+.place-detail strong {
+    color: var(--brand);
+}

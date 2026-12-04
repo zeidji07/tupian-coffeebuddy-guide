@@ -8,106 +8,131 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="page">
 
-    <header class="site-header">
+<header class="site-header">
 
-        <h1>Budget Coffee Shop Around TUP Manila</h1>
+    <h1 id="guide-name">Budget Coffee Shop Around TUP Manila</h1>
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 
-    </header>
+</header>
 
-    <main>
+<main>
 
-        <section class="contact-section">
+    <section class="contact-section">
 
-            <h2>Contact Us</h2>
+        <h2>Contact Us</h2>
 
-            <p>
-                Have a suggestion, found incorrect information, or want to ask
-                a question? We'd love to hear from you!
-            </p>
+        <p>
+            Have a suggestion, found incorrect information, or want to ask a
+            question? We'd love to hear from you!
+        </p>
 
-            <form class="contact-form">
+        <p>
+            <strong>Total Coffee Shops Reviewed:</strong>
+            <span id="shop-count"></span>
+        </p>
 
-                <fieldset>
+        <form class="contact-form">
 
-                    <legend>Your Details</legend>
+            <fieldset>
 
-                    <p>
-                        <label for="name">Name</label><br>
-                        <input
-                            type="text"
-                            id="name"
-                            name="name"
-                            required>
-                    </p>
+                <legend>Your Details</legend>
 
-                    <p>
-                        <label for="email">Email</label><br>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            required>
-                    </p>
+                <p>
+                    <label for="name">Name</label><br>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required>
+                </p>
 
-                    <p>
-                        <label for="subject">Subject</label><br>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required>
+                </p>
 
-                        <select id="subject" name="subject">
+                <p>
+                    <label for="subject">Subject</label><br>
 
-                            <option value="suggest-place">
-                                Suggest a Place
-                            </option>
+                    <select id="subject" name="subject">
 
-                            <option value="correct-detail">
-                                Correct a Detail
-                            </option>
+                        <option value="suggest-place">
+                            Suggest a Place
+                        </option>
 
-                            <option value="question">
-                                Ask a Question
-                            </option>
+                        <option value="correct-detail">
+                            Correct a Detail
+                        </option>
 
-                            <option value="other">
-                                Other
-                            </option>
+                        <option value="question">
+                            Ask a Question
+                        </option>
 
-                        </select>
+                        <option value="other">
+                            Other
+                        </option>
 
-                    </p>
+                    </select>
 
-                    <p>
-                        <label for="message">Message</label><br>
+                </p>
 
-                        <textarea
-                            id="message"
-                            name="message"
-                            required></textarea>
-                    </p>
+                <p>
+                    <label for="message">Message</label><br>
 
-                    <button type="submit">
-                        Send Message
-                    </button>
+                    <textarea
+                        id="message"
+                        name="message"
+                        required></textarea>
+                </p>
 
-                </fieldset>
+                <button type="submit">
+                    Send Message
+                </button>
 
-            </form>
+            </fieldset>
 
-        </section>
+        </form>
 
-    </main>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Zedrick James Fernandez</p>
-    </footer>
+</main>
+
+<aside class="side-panel">
+
+    <h2>Quick Guide</h2>
+
+    <ul>
+
+        <li><strong>Best Budget:</strong> Pick Up Coffee</li>
+
+        <li><strong>Best for Studying:</strong> Bo's Coffee</li>
+
+        <li><strong>Best Wi-Fi &amp; AC:</strong> Starbucks SM Manila</li>
+
+    </ul>
+
+</aside>
+
+<footer>
+
+    <p id="footer-copyright"></p>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 

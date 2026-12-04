@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +12,7 @@
 
 <header class="site-header">
 
-    <h1>Budget Coffee Shop Around TUP Manila</h1>
+    <h1 id="guide-name">Budget Coffee Shop Around TUP Manila</h1>
 
     <nav>
         <ul>
@@ -26,7 +27,20 @@
 <main>
 
     <section class="hero">
-        <p>Affordable coffee shop spots around campus.</p>
+
+        <div>
+
+            <p>
+                Affordable coffee shop spots around campus.
+            </p>
+
+            <p>
+                <strong>Total Coffee Shops Reviewed:</strong>
+                <span id="shop-count"></span>
+            </p>
+
+        </div>
+
     </section>
 
     <section>
@@ -45,7 +59,9 @@
                     I recommend this place because of its affordable price yet expensive taste.
                 </p>
 
-                <img src="images/pickup.jpg" alt="Pick Up Coffee picture">
+                <img
+                    src="images/pickup.jpg"
+                    alt="Pick Up Coffee picture">
 
             </article>
 
@@ -59,7 +75,9 @@
                     I recommend Bo's Coffee for students who want to enjoy coffee in a comfortable place while studying or relaxing.
                 </p>
 
-                <img src="images/bo'scoffee.jpg" alt="Bo's Coffee picture">
+                <img
+                    src="images/bo'scoffee.jpg"
+                    alt="Bo's Coffee picture">
 
             </article>
 
@@ -73,10 +91,16 @@
                     I recommend this place for its variety of coffee and drinks and its comfortable atmosphere for meeting friends.
                 </p>
 
-                <img src="images/starbucks.jpg" alt="Starbucks picture">
+                <img
+                    src="images/starbucks.jpg"
+                    alt="Starbucks picture">
 
                 <ul>
-                    <li><a href="places/starbucks.html">Read more</a></li>
+                    <li>
+                        <a href="places/starbucks.html">
+                            Read More
+                        </a>
+                    </li>
                 </ul>
 
             </article>
@@ -88,19 +112,29 @@
 </main>
 
 <aside class="side-panel">
+
     <h2>Quick Guide</h2>
+
     <ul>
+
         <li><strong>Best Budget:</strong> Pick Up Coffee</li>
+
         <li><strong>Best for Studying:</strong> Bo's Coffee</li>
+
         <li><strong>Best Wi-Fi &amp; AC:</strong> Starbucks SM Manila</li>
+
     </ul>
+
 </aside>
 
 <footer>
 
-    <p>&copy; 2026 Zedrick James Fernandez</p>
+    <p id="footer-copyright"></p>
 
 </footer>
 
+<script src="script.js"></script>
+
 </body>
+
 </html>
