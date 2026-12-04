@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Budget Coffee Shop Around TUP Manila</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <h1>Budget Coffee Shop Around TUP Manila</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="contact-section">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Have a suggestion, found incorrect information, or want to ask
+                a question? We'd love to hear from you!
+            </p>
+
+            <form class="contact-form">
+
+                <fieldset>
+
+                    <legend>Your Details</legend>
+
+                    <p>
+                        <label for="name">Name</label><br>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email</label><br>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="subject">Subject</label><br>
+
+                        <select id="subject" name="subject">
+
+                            <option value="suggest-place">
+                                Suggest a Place
+                            </option>
+
+                            <option value="correct-detail">
+                                Correct a Detail
+                            </option>
+
+                            <option value="question">
+                                Ask a Question
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </p>
+
+                    <p>
+                        <label for="message">Message</label><br>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            required></textarea>
+                    </p>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zedrick James Fernandez</p>
+    </footer>
+
+</body>
+
+</html>

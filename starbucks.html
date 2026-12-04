@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks - Budget Coffee Shop Around TUP Manila</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <h1>Budget Coffee Shop Around TUP Manila</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="place-detail">
+
+            <h2>Starbucks</h2>
+
+            <img src="../images/starbucks.jpg" alt="Starbucks Coffee">
+
+            <p>
+                Starbucks is one of the most popular coffee shops near TUP Manila,
+                especially for students looking for a comfortable place to study,
+                work on assignments, or meet with friends. It offers a wide variety
+                of coffee, non-coffee beverages, pastries, and snacks in a relaxing
+                environment with free Wi-Fi and air-conditioned seating.
+            </p>
+
+            <p>
+                Although it is more expensive than most coffee shops around the
+                university, many students visit Starbucks because of its consistent
+                drink quality, spacious seating, and quiet atmosphere that is ideal
+                for studying.
+            </p>
+
+        </section>
+
+        <section class="contact-section">
+
+            <h2>Suggest a Place</h2>
+
+            <p>
+                Know another coffee shop around TUP Manila that students should
+                visit? Send us your recommendation below.
+            </p>
+
+            <form class="contact-form">
+
+                <fieldset>
+
+                    <legend>Place Information</legend>
+
+                    <p>
+                        <label for="place-name">Place Name</label><br>
+                        <input
+                            type="text"
+                            id="place-name"
+                            name="place-name"
+                            required>
+                    </p>
+
+                    <p>
+                        <label>Category</label><br>
+
+                        <input type="radio" id="coffee" name="category" value="coffee">
+                        <label for="coffee">Coffee Shop</label><br>
+
+                        <input type="radio" id="study" name="category" value="study">
+                        <label for="study">Study Spot</label><br>
+
+                        <input type="radio" id="food" name="category" value="food">
+                        <label for="food">Food Spot</label>
+                    </p>
+
+                    <p>
+                        <label>What makes it great?</label><br>
+
+                        <input type="checkbox" id="affordable" name="feature" value="Affordable">
+                        <label for="affordable">Affordable</label><br>
+
+                        <input type="checkbox" id="wifi" name="feature" value="Wi-Fi">
+                        <label for="wifi">Good Wi-Fi</label><br>
+
+                        <input type="checkbox" id="comfortable" name="feature" value="Comfortable">
+                        <label for="comfortable">Comfortable</label><br>
+
+                        <input type="checkbox" id="quiet" name="feature" value="Quiet">
+                        <label for="quiet">Quiet Environment</label>
+                    </p>
+
+                    <p>
+                        <label for="email">Your Email</label><br>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required>
+                    </p>
+
+                    <button type="submit">
+                        Submit Recommendation
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zedrick James Fernandez</p>
+    </footer>
+
+</body>
+
+</html>
